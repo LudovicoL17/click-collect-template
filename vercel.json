@@ -1,0 +1,15 @@
+{
+  "rewrites": [
+    { "source": "/api/menu",    "destination": "/api/menu" },
+    { "source": "/api/ordini",  "destination": "/api/ordini" },
+    { "source": "/api/slots",   "destination": "/api/slots" },
+    { "source": "/api/payment", "destination": "/api/payment" },
+    { "source": "/api/zone/check", "destination": "/api/zone" },
+    { "source": "/api/notify",  "destination": "/api/notify" },
+    { "source": "/api/config",  "destination": "/api/config" },
+    { "source": "/api/setup",   "destination": "/api/setup" },
+    { "source": "/cucina",      "destination": "/kitchen.html" },
+    { "source": "/admin",       "destination": "/admin.html" },
+    { "source": "/",            "destination": "/index.html" }
+  ]
+}

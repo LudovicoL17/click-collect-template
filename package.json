@@ -1,0 +1,9 @@
+{
+  "name": "click-collect-ristorante",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "@libsql/client": "^0.6.0",
+    "stripe": "^14.0.0"
+  }
+}
